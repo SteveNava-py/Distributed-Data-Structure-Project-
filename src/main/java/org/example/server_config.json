@@ -1,0 +1,15 @@
+{
+  "servers": [
+    {
+      "name": "Server 1",
+      "ip": "localhost",
+      "port": 8754
+    },
+    {
+      "name": "Server 2",
+      "ip": "localhost",
+      "port": 8755
+    }
+
+  ]
+}
